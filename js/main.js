@@ -31,7 +31,7 @@ $(function () {
     })
 
 
-    // 资讯页面轮播图
+    // ニュース页面轮播图
     var newsSwiper1 = new Swiper('.page-news .swiper', {
         autoplay: {
             delay: 3500,
@@ -80,7 +80,7 @@ $(function () {
 
 
 
-    // 情报页图片切换
+    // 情報页图片切换
     var swiper_img = new Swiper(".page-lore .swiper_img", {
         loop: true,
         spaceBetween: 0,
@@ -88,7 +88,7 @@ $(function () {
         watchSlidesProgress: true,
     });
 
-    // 情报页文字切换
+    // 情報页文字切换
     var swiper_txt = new Swiper(".page-lore .swiper_txt", {
         loop: true,
         spaceBetween: 0,
